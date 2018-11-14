@@ -6,9 +6,25 @@
 ## 部品組み付け例
 - 部品組み付け例は以下のとおりです。
 
+![組み付け例](img/KZ80-1MSRAM-1.jpg)
+
+## メモリーマップについて
+- メモリーマップは以下の通りです。
+
+![メモリーマップ](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/mem-image.png)
+
+|アドレス|説明|
+|:--|:--|
+|0000h-3FFFh|- 16kB ROM領域
+  - 28C256(32kBx8)の半分をROM領域として使用します。|
+|||
+|||
 
 
 ## 回路について
+- 回路図は[こちら](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM.pdf)です。
+
+### 
 
 ## 組み付けする部品等について
 
