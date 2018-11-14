@@ -41,6 +41,8 @@
   - 2ビット分のバンク番号ビット分のバンク番号信号を使って128kB SRAMのアドレスバスA16、A15をコントロールしています。ただし、バンク番号0(ゼロ)を指定された場合はバンク1へと読み替えるようにゲートIC(74HC00、74HC04)を組んでいます。
 
 ## 組み付けする部品等について
+- 部品表は[こちら](https://github.com/kuninet/Z80_1MRAMB/blob/master/KiCAD/Z80-1MSRAM.ods)をご覧ください。OpenOfficeのCalc等で開けるファイルとなっています。
+  - https://github.com/kuninet/Z80_1MRAMB/blob/master/KiCAD/Z80-1MSRAM.ods
 - 128kB SRAMはHC628128同等品を使用してください。
   - 秋月電子で販売されている SOPタイプの128kB SRAMをDIP変換して使用するなどの場合、ピンアサインが異なるタイプもあるようですのでご注意ください。
 - ROMはEEPROM 28C256タイプのうち16kBを使用します。ROM書き込みの際16kBを超えた部分はアクセスできませんのでご注意ください。
