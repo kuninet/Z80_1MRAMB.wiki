@@ -24,6 +24,8 @@
 ## 回路について
 - 回路図は[こちら](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM.pdf)です。
 
+![回路図](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM.jpg)
+
 ### SBC8080バスとの接続
 - SBC8080バスとの接続は、アドレスバス(A0〜A14)、データバス(D0〜D7)、#MEMR/#MEMW(メモリー読み/書き)信号線をROM/RAMと直結しています。
   - 128kB RAMのアドレスバスA15、A16の2本の信号線のコントロールは「バンク切り替え」の項で詳しく記述します。
