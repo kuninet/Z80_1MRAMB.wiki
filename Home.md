@@ -4,8 +4,7 @@
 - [Z80 CPUボード(KZ80-CPUB)](https://github.com/kuninet/Z80_CPUB/wiki)や[SBC8080 CPUルーズキット](https://vintagechips.wordpress.com/2018/06/24/sbc8080-cpu%E3%83%AB%E3%83%BC%E3%82%BA%E3%82%AD%E3%83%83%E3%83%88/)と組み合わせて使用できる 128kB SRAM+16k ROMボードです。
 
 ## 部品組み付け例
-- REV1基板の部品組み付け例は以下のとおりです。
-- REV2基板は鋭意製造確認中。
+- REV2基板の組み付け例は以下のとおりです。
 
 ![組み付け例](img/KZ80-1MSRAM-1.jpg)
 
