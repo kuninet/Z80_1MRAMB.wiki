@@ -23,7 +23,8 @@
 - REV1基板ではバンク番号00は無視。REV2基板ではバンク番号を00に設定すると64k FullRAMになります。
 
 ## 回路について
-- 回路図は[こちら](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM.pdf)です。
+- ☆REV2基板の回路図は[リリース2.1](https://github.com/kuninet/Z80_1MRAMB/releases/tag/2.1)のzipファイルをご覧ください。
+- 最新の回路図(試作中)は[こちら](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM.pdf)です。
 
 ![回路図](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM.jpg)
 
