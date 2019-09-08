@@ -8,6 +8,11 @@
 
 |リビジョン|リンク|
 |:--|:--|
-|REV1||
+|[REV1](https://github.com/kuninet/Z80_1MRAMB/wiki/KZ80-1MRSAM-REV1)|初期バージョン(I/Oアドレス固定)|
+|[REV2](https://github.com/kuninet/Z80_1MRAMB/wiki/KZ80-1MRSAM-REV2)||
+|[REV3](https://github.com/kuninet/Z80_1MRAMB/wiki/KZ80-1MRSAM-REV3)||
+
+## ライセンスについて
+- 本基板の情報に関してはMITライセンスを適用します。
 
 
