@@ -22,9 +22,9 @@
 - REV2/3基板ではバンク番号を00に設定すると64k FullRAMになります。
 
 ## 回路について
-- REV2基板の回路図は[こちら](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM-REV2.pdf)
+- 回路図は[こちら](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM-REV3.pdf)
 
-![回路図](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM-REV2.jpg)
+![回路図](https://github.com/kuninet/Z80_1MRAMB/blob/master/image/Z80-1MSRAM-REV3.jpg)
 
 ### SBC8080バスとの接続
 - SBC8080バスとの接続は、アドレスバス(A0〜A14)、データバス(D0〜D7)、#MEMR/#MEMW(メモリー読み/書き)信号線をROM/RAMと直結しています。
