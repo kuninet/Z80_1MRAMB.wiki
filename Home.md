@@ -6,7 +6,7 @@
 ## リビジョンごとのドキュメントについて
 - リビジョンごとにドキュメントが分かれています。以下のWikiページを参照ください。
 
-|リビジョン|リンク|
+|リビジョン|概要|
 |:--|:--|
 |[REV1](https://github.com/kuninet/Z80_1MRAMB/wiki/KZ80-1MRSAM-REV1)|初期バージョン(I/Oアドレス固定)|
 |[REV2](https://github.com/kuninet/Z80_1MRAMB/wiki/KZ80-1MRSAM-REV2)|バンクレジスタ変更、I/Oアドレス可変、64kフルRAM対応|
